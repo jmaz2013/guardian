@@ -1,0 +1,734 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09128590D3391CE47D8A0AD2 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = C48E9A2C9F65B53F0CBF5249 /* FirebaseStorage */; };
+		0D2424F9DFEF19147134011F /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = DB161B86DD83935906D1CEEC /* FirebaseStorage */; };
+		17EF8A53B8E895C070168F24 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = B970F727C22314732C2E0D59 /* FirebaseAuth */; };
+		1C4277B8AD47153A0E4A9CBC /* GuardianMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8974B3FAB16D9F319D33135 /* GuardianMacApp.swift */; };
+		2C3113B71333D7290FC842F9 /* FirebaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6911A05229BEB213B2A186C /* FirebaseManager.swift */; };
+		2D0C4E52B57628FFD0DA29AF /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 32C5C548823C8ED1BADC0694 /* GoogleService-Info.plist */; };
+		3282E457144694DB640B3588 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F6C289E334E9AD3DC6244C /* CameraPreviewView.swift */; };
+		3C0534F2EFCFB5F7EA213775 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0473513AF838EAA9332ABA0D /* ContentView.swift */; };
+		3D6806688907530E7FA27533 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 33A9AE04A03F7683C4D0D398 /* FirebaseMessaging */; };
+		40682D14DAF6C1CBCCB34294 /* AlarmDelayStepper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1870CBB564E565AC45D2695B /* AlarmDelayStepper.swift */; };
+		420744D909A039D073F1C794 /* ControlPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62EBA4E254C9E11AEF6CCF3E /* ControlPanelView.swift */; };
+		47B12EC5B960448458F89A46 /* EventHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F6014F1EC51485807930D9 /* EventHistoryView.swift */; };
+		489738DB63CC728FD3A0AAC2 /* AudioAlertManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E87A064714D11544D0E314 /* AudioAlertManager.swift */; };
+		4CF581637ADF96529BF431D6 /* CameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E85C8B952956634A8F770C8 /* CameraManager.swift */; };
+		551CBA2A81A92AC9DFB51D73 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 80EE438D472B6D730E8D293B /* GoogleService-Info.plist */; };
+		5F50A732FC028FEA924C0C27 /* Logger+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3D930753FCD4A6723B3FD4 /* Logger+Extensions.swift */; };
+		63C99485CBAFADA94A3E03AF /* GuardianMacTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 986F936A0F2244D919314C7C /* GuardianMacTests.swift */; };
+		7D5A0620A10F97FA9C4C7A26 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B79239494EE25F61FB8C01FF /* SettingsView.swift */; };
+		7D62FA4EDA2B1C52B9BF90D9 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 95E00FF84161658EBF8BE1A4 /* FirebaseFirestore */; };
+		80C79968CD6D4FA07625C715 /* GuardianIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB882A1E33B0586C5923CD55 /* GuardianIOSApp.swift */; };
+		888922121A76BE2C48237A53 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A06D9118EC2195F3DF6EA80 /* MainTabView.swift */; };
+		8CA96FA6D160A587BFCB9E10 /* SecurityStatusCircle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1793E57C860DE206A74E35A4 /* SecurityStatusCircle.swift */; };
+		90630616932D89CAFD861BC6 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 61073CA8577814D97D578095 /* FirebaseCore */; };
+		908D3C43801D77442D96C6AD /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC1F37C325DE839244CC6C6 /* FirebaseFirestore */; };
+		AAE26D716DE07AAD86082ABA /* EventHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9581432C2441AE7BBBB2BDF1 /* EventHistoryView.swift */; };
+		C5652C9CEBE13ED227D26319 /* FirebaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6911A05229BEB213B2A186C /* FirebaseManager.swift */; };
+		C8D78B1F47F8BDC9BCF24F76 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5E17A3D8BF1C26EC7B269934 /* FirebaseCore */; };
+		D788FF1E650F79708D46E2F8 /* Logger+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3D930753FCD4A6723B3FD4 /* Logger+Extensions.swift */; };
+		DEDB0FE01C2BCE1FBD51E616 /* HueManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE2692F005F0FE9F2303338 /* HueManager.swift */; };
+		EC042541F0B106DBBC313CEB /* GuardianCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E99AA212090660830705FB8D /* GuardianCoordinator.swift */; };
+		FC94241708A90F8D8E4B53C9 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 1F9AA396D6BD9D5BF3F431D5 /* FirebaseAuth */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B697596C01182586B528C643 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 43B7EA379EFCFB7E728319A0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7ACE9865A027E3973F367ED2;
+			remoteInfo = GuardianMac;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0473513AF838EAA9332ABA0D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		09E87A064714D11544D0E314 /* AudioAlertManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioAlertManager.swift; sourceTree = "<group>"; };
+		0A06D9118EC2195F3DF6EA80 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		1793E57C860DE206A74E35A4 /* SecurityStatusCircle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityStatusCircle.swift; sourceTree = "<group>"; };
+		1870CBB564E565AC45D2695B /* AlarmDelayStepper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmDelayStepper.swift; sourceTree = "<group>"; };
+		32C5C548823C8ED1BADC0694 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		37F6C289E334E9AD3DC6244C /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		3FE2692F005F0FE9F2303338 /* HueManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HueManager.swift; sourceTree = "<group>"; };
+		4F6E33D4509BF68E95C04BC3 /* GuardianIOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GuardianIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		62EBA4E254C9E11AEF6CCF3E /* ControlPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanelView.swift; sourceTree = "<group>"; };
+		63EA4FDECBC480098AE7D895 /* GuardianMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GuardianMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E85C8B952956634A8F770C8 /* CameraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraManager.swift; sourceTree = "<group>"; };
+		80EE438D472B6D730E8D293B /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		8275DCC0E6FAB841BB8FB6CA /* GuardianMac.xctestplan */ = {isa = PBXFileReference; path = GuardianMac.xctestplan; sourceTree = "<group>"; };
+		9581432C2441AE7BBBB2BDF1 /* EventHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventHistoryView.swift; sourceTree = "<group>"; };
+		986F936A0F2244D919314C7C /* GuardianMacTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuardianMacTests.swift; sourceTree = "<group>"; };
+		AE3D930753FCD4A6723B3FD4 /* Logger+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Logger+Extensions.swift"; sourceTree = "<group>"; };
+		AF54E5D7BB4E52BE81BE6410 /* GuardianMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GuardianMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B79239494EE25F61FB8C01FF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB882A1E33B0586C5923CD55 /* GuardianIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuardianIOSApp.swift; sourceTree = "<group>"; };
+		C6911A05229BEB213B2A186C /* FirebaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseManager.swift; sourceTree = "<group>"; };
+		D8974B3FAB16D9F319D33135 /* GuardianMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuardianMacApp.swift; sourceTree = "<group>"; };
+		E50C33AC22718522A6D18E32 /* GuardianMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GuardianMac.entitlements; sourceTree = "<group>"; };
+		E5F6014F1EC51485807930D9 /* EventHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventHistoryView.swift; sourceTree = "<group>"; };
+		E99AA212090660830705FB8D /* GuardianCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuardianCoordinator.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8237CDBFCF0BDFB2F1DF5A0A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90630616932D89CAFD861BC6 /* FirebaseCore in Frameworks */,
+				17EF8A53B8E895C070168F24 /* FirebaseAuth in Frameworks */,
+				908D3C43801D77442D96C6AD /* FirebaseFirestore in Frameworks */,
+				0D2424F9DFEF19147134011F /* FirebaseStorage in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE46BF08C45756EC1851B8B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8D78B1F47F8BDC9BCF24F76 /* FirebaseCore in Frameworks */,
+				FC94241708A90F8D8E4B53C9 /* FirebaseAuth in Frameworks */,
+				7D62FA4EDA2B1C52B9BF90D9 /* FirebaseFirestore in Frameworks */,
+				09128590D3391CE47D8A0AD2 /* FirebaseStorage in Frameworks */,
+				3D6806688907530E7FA27533 /* FirebaseMessaging in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		25BB903682F66F1934D61983 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4F6E33D4509BF68E95C04BC3 /* GuardianIOS.app */,
+				63EA4FDECBC480098AE7D895 /* GuardianMac.app */,
+				AF54E5D7BB4E52BE81BE6410 /* GuardianMacTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		557FF0DE65AA12B4EAE37030 /* GuardianMac */ = {
+			isa = PBXGroup;
+			children = (
+				09E87A064714D11544D0E314 /* AudioAlertManager.swift */,
+				6E85C8B952956634A8F770C8 /* CameraManager.swift */,
+				37F6C289E334E9AD3DC6244C /* CameraPreviewView.swift */,
+				0473513AF838EAA9332ABA0D /* ContentView.swift */,
+				E5F6014F1EC51485807930D9 /* EventHistoryView.swift */,
+				C6911A05229BEB213B2A186C /* FirebaseManager.swift */,
+				80EE438D472B6D730E8D293B /* GoogleService-Info.plist */,
+				E99AA212090660830705FB8D /* GuardianCoordinator.swift */,
+				E50C33AC22718522A6D18E32 /* GuardianMac.entitlements */,
+				D8974B3FAB16D9F319D33135 /* GuardianMacApp.swift */,
+				3FE2692F005F0FE9F2303338 /* HueManager.swift */,
+				AE3D930753FCD4A6723B3FD4 /* Logger+Extensions.swift */,
+				B79239494EE25F61FB8C01FF /* SettingsView.swift */,
+			);
+			path = GuardianMac;
+			sourceTree = "<group>";
+		};
+		6B2FC5BA08A65A1211BBD75D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				1870CBB564E565AC45D2695B /* AlarmDelayStepper.swift */,
+				1793E57C860DE206A74E35A4 /* SecurityStatusCircle.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		9F54D447788B585EFE5B8068 /* GuardianMacTests */ = {
+			isa = PBXGroup;
+			children = (
+				8275DCC0E6FAB841BB8FB6CA /* GuardianMac.xctestplan */,
+				986F936A0F2244D919314C7C /* GuardianMacTests.swift */,
+			);
+			path = GuardianMacTests;
+			sourceTree = "<group>";
+		};
+		C33FFD521AAF5CCBE7224885 /* GuardianIOSv2 */ = {
+			isa = PBXGroup;
+			children = (
+				32C5C548823C8ED1BADC0694 /* GoogleService-Info.plist */,
+				BB882A1E33B0586C5923CD55 /* GuardianIOSApp.swift */,
+				EE1C20730EDB1B35807423A6 /* Views */,
+			);
+			path = GuardianIOSv2;
+			sourceTree = "<group>";
+		};
+		C9E7074110BD10E155F64D1F = {
+			isa = PBXGroup;
+			children = (
+				C33FFD521AAF5CCBE7224885 /* GuardianIOSv2 */,
+				557FF0DE65AA12B4EAE37030 /* GuardianMac */,
+				9F54D447788B585EFE5B8068 /* GuardianMacTests */,
+				25BB903682F66F1934D61983 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EE1C20730EDB1B35807423A6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				62EBA4E254C9E11AEF6CCF3E /* ControlPanelView.swift */,
+				9581432C2441AE7BBBB2BDF1 /* EventHistoryView.swift */,
+				0A06D9118EC2195F3DF6EA80 /* MainTabView.swift */,
+				6B2FC5BA08A65A1211BBD75D /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		15664F8077D2A02D7C75DD58 /* GuardianMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9EEA3690AD59C21DCD7CD25 /* Build configuration list for PBXNativeTarget "GuardianMacTests" */;
+			buildPhases = (
+				E35F77FBA84D445A50379E00 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				65ECD281FAA340E5492358EB /* PBXTargetDependency */,
+			);
+			name = GuardianMacTests;
+			packageProductDependencies = (
+			);
+			productName = GuardianMacTests;
+			productReference = AF54E5D7BB4E52BE81BE6410 /* GuardianMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4B12EB38CB34A88AF95BF2AD /* GuardianIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04337D7D20FF3EFFD5D4396D /* Build configuration list for PBXNativeTarget "GuardianIOS" */;
+			buildPhases = (
+				C4F55A76ED94EFCA81CF5942 /* Sources */,
+				346EBCC62F5A9CB79A126F34 /* Resources */,
+				CE46BF08C45756EC1851B8B6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuardianIOS;
+			packageProductDependencies = (
+				5E17A3D8BF1C26EC7B269934 /* FirebaseCore */,
+				1F9AA396D6BD9D5BF3F431D5 /* FirebaseAuth */,
+				95E00FF84161658EBF8BE1A4 /* FirebaseFirestore */,
+				C48E9A2C9F65B53F0CBF5249 /* FirebaseStorage */,
+				33A9AE04A03F7683C4D0D398 /* FirebaseMessaging */,
+			);
+			productName = GuardianIOS;
+			productReference = 4F6E33D4509BF68E95C04BC3 /* GuardianIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7ACE9865A027E3973F367ED2 /* GuardianMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8ECEB67502886514CAD0C3C5 /* Build configuration list for PBXNativeTarget "GuardianMac" */;
+			buildPhases = (
+				2594C0613287FC78048DE84F /* Sources */,
+				DC6C171C2EBC5B97AEAC332A /* Resources */,
+				8237CDBFCF0BDFB2F1DF5A0A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuardianMac;
+			packageProductDependencies = (
+				61073CA8577814D97D578095 /* FirebaseCore */,
+				B970F727C22314732C2E0D59 /* FirebaseAuth */,
+				1CC1F37C325DE839244CC6C6 /* FirebaseFirestore */,
+				DB161B86DD83935906D1CEEC /* FirebaseStorage */,
+			);
+			productName = GuardianMac;
+			productReference = 63EA4FDECBC480098AE7D895 /* GuardianMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		43B7EA379EFCFB7E728319A0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4B12EB38CB34A88AF95BF2AD = {
+						DevelopmentTeam = J4YE73M8B6;
+						ProvisioningStyle = Automatic;
+					};
+					7ACE9865A027E3973F367ED2 = {
+						DevelopmentTeam = J4YE73M8B6;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5D30A183B83D3B560317D56F /* Build configuration list for PBXProject "Guardian" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C9E7074110BD10E155F64D1F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 25BB903682F66F1934D61983 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4B12EB38CB34A88AF95BF2AD /* GuardianIOS */,
+				7ACE9865A027E3973F367ED2 /* GuardianMac */,
+				15664F8077D2A02D7C75DD58 /* GuardianMacTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		346EBCC62F5A9CB79A126F34 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D0C4E52B57628FFD0DA29AF /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC6C171C2EBC5B97AEAC332A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				551CBA2A81A92AC9DFB51D73 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2594C0613287FC78048DE84F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				489738DB63CC728FD3A0AAC2 /* AudioAlertManager.swift in Sources */,
+				4CF581637ADF96529BF431D6 /* CameraManager.swift in Sources */,
+				3282E457144694DB640B3588 /* CameraPreviewView.swift in Sources */,
+				3C0534F2EFCFB5F7EA213775 /* ContentView.swift in Sources */,
+				47B12EC5B960448458F89A46 /* EventHistoryView.swift in Sources */,
+				2C3113B71333D7290FC842F9 /* FirebaseManager.swift in Sources */,
+				EC042541F0B106DBBC313CEB /* GuardianCoordinator.swift in Sources */,
+				1C4277B8AD47153A0E4A9CBC /* GuardianMacApp.swift in Sources */,
+				DEDB0FE01C2BCE1FBD51E616 /* HueManager.swift in Sources */,
+				5F50A732FC028FEA924C0C27 /* Logger+Extensions.swift in Sources */,
+				7D5A0620A10F97FA9C4C7A26 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4F55A76ED94EFCA81CF5942 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40682D14DAF6C1CBCCB34294 /* AlarmDelayStepper.swift in Sources */,
+				420744D909A039D073F1C794 /* ControlPanelView.swift in Sources */,
+				AAE26D716DE07AAD86082ABA /* EventHistoryView.swift in Sources */,
+				C5652C9CEBE13ED227D26319 /* FirebaseManager.swift in Sources */,
+				80C79968CD6D4FA07625C715 /* GuardianIOSApp.swift in Sources */,
+				D788FF1E650F79708D46E2F8 /* Logger+Extensions.swift in Sources */,
+				888922121A76BE2C48237A53 /* MainTabView.swift in Sources */,
+				8CA96FA6D160A587BFCB9E10 /* SecurityStatusCircle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E35F77FBA84D445A50379E00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63C99485CBAFADA94A3E03AF /* GuardianMacTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		65ECD281FAA340E5492358EB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7ACE9865A027E3973F367ED2 /* GuardianMac */;
+			targetProxy = B697596C01182586B528C643 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3B478C3A0FD9D46049228786 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3F5FCF29B6C312FBFE5C0C48 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.GuardianMacTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GuardianMac.app/Contents/MacOS/GuardianMac";
+			};
+			name = Release;
+		};
+		56DCA154C5BADD198738E549 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GuardianMac/GuardianMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J4YE73M8B6;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Guardian;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSAppTransportSecurity = "<dict><key>NSAllowsLocalNetworking</key><true/></dict>";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Guardian requires camera access to detect intruders.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Guardian needs local network access to control Philips Hue lights.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Guardian requires microphone access for audio functionality.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.mac;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		830FF69040FCE11CDE97F368 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		874E1625E76DEAB46A52538B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J4YE73M8B6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Guardian;
+				INFOPLIST_KEY_UIBackgroundModes = "remote-notification";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C0C81A6C1E4067D6557B72F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GuardianMac/GuardianMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J4YE73M8B6;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Guardian;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSAppTransportSecurity = "<dict><key>NSAllowsLocalNetworking</key><true/></dict>";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Guardian requires camera access to detect intruders.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Guardian needs local network access to control Philips Hue lights.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Guardian requires microphone access for audio functionality.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.mac;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E3FE34DF1726958AE95E5596 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.GuardianMacTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GuardianMac.app/Contents/MacOS/GuardianMac";
+			};
+			name = Debug;
+		};
+		E9E91C639491FF1A0F6E122A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J4YE73M8B6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Guardian;
+				INFOPLIST_KEY_UIBackgroundModes = "remote-notification";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04337D7D20FF3EFFD5D4396D /* Build configuration list for PBXNativeTarget "GuardianIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				874E1625E76DEAB46A52538B /* Debug */,
+				E9E91C639491FF1A0F6E122A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5D30A183B83D3B560317D56F /* Build configuration list for PBXProject "Guardian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				830FF69040FCE11CDE97F368 /* Debug */,
+				3B478C3A0FD9D46049228786 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8ECEB67502886514CAD0C3C5 /* Build configuration list for PBXNativeTarget "GuardianMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56DCA154C5BADD198738E549 /* Debug */,
+				C0C81A6C1E4067D6557B72F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E9EEA3690AD59C21DCD7CD25 /* Build configuration list for PBXNativeTarget "GuardianMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3FE34DF1726958AE95E5596 /* Debug */,
+				3F5FCF29B6C312FBFE5C0C48 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1CC1F37C325DE839244CC6C6 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		1F9AA396D6BD9D5BF3F431D5 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		33A9AE04A03F7683C4D0D398 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		5E17A3D8BF1C26EC7B269934 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		61073CA8577814D97D578095 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		95E00FF84161658EBF8BE1A4 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		B970F727C22314732C2E0D59 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		C48E9A2C9F65B53F0CBF5249 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		DB161B86DD83935906D1CEEC /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6638427B5AAC5EC0401A985B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 43B7EA379EFCFB7E728319A0 /* Project object */;
+}

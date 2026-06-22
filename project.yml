@@ -1,0 +1,81 @@
+name: Guardian
+options:
+  bundleIdPrefix: com.guardian
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    majorVersion: 11.0.0
+targets:
+  GuardianMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: GuardianMac
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.guardian.mac
+        DEVELOPMENT_TEAM: J4YE73M8B6
+        MARKETING_VERSION: 1.0
+        CURRENT_PROJECT_VERSION: 1
+        INFOPLIST_KEY_CFBundleDisplayName: Guardian
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.lifestyle
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_ENTITLEMENTS: GuardianMac/GuardianMac.entitlements
+        INFOPLIST_KEY_NSCameraUsageDescription: "Guardian requires camera access to detect intruders."
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Guardian requires microphone access for audio functionality."
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "Guardian needs local network access to control Philips Hue lights."
+        INFOPLIST_KEY_NSAppTransportSecurity: "<dict><key>NSAllowsLocalNetworking</key><true/></dict>"
+        OTHER_LDFLAGS: ["-ObjC"]
+    dependencies:
+      - package: Firebase
+        product: FirebaseCore
+      - package: Firebase
+        product: FirebaseAuth
+      - package: Firebase
+        product: FirebaseFirestore
+      - package: Firebase
+        product: FirebaseStorage
+
+  GuardianIOS:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: GuardianIOSv2
+      - path: GuardianMac/FirebaseManager.swift
+      - path: GuardianMac/Logger+Extensions.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.guardian.ios
+        DEVELOPMENT_TEAM: J4YE73M8B6
+        MARKETING_VERSION: 1.0
+        CURRENT_PROJECT_VERSION: 1
+        INFOPLIST_KEY_CFBundleDisplayName: Guardian
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIBackgroundModes: "remote-notification"
+        OTHER_LDFLAGS: ["-ObjC"]
+    dependencies:
+      - package: Firebase
+        product: FirebaseCore
+      - package: Firebase
+        product: FirebaseAuth
+      - package: Firebase
+        product: FirebaseFirestore
+      - package: Firebase
+        product: FirebaseStorage
+      - package: Firebase
+        product: FirebaseMessaging
+
+  GuardianMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [GuardianMacTests]
+    dependencies:
+      - target: GuardianMac

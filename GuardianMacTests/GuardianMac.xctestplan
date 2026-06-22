@@ -1,0 +1,29 @@
+{
+  "configurations" : [
+    {
+      "id" : "4E4F93AD-ED96-43CE-8F83-B7B105CC6114",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Guardian.xcodeproj",
+      "identifier" : "7ACE9865A027E3973F367ED2",
+      "name" : "GuardianMac"
+    }
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:Guardian.xcodeproj",
+        "identifier" : "15664F8077D2A02D7C75DD58",
+        "name" : "GuardianMacTests"
+      }
+    }
+  ],
+  "version" : 1
+}

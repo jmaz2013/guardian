@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "outDir": "lib",
+    "strict": true,
+    "skipLibCheck": true,
+    "target": "es2017"
+  },
+  "include": ["src"]
+}
